@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou o Otávio Cunha!
+# 👋 Olá, eu sou o Otavio Cunha!
 
 Sou estudante e entusiasta da tecnologia, atualmente focado em construir uma base sólida no mundo da programação e do desenvolvimento de software.
 
